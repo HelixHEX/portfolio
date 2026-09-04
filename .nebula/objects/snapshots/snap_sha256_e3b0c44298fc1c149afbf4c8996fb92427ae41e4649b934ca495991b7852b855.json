@@ -1,0 +1,12 @@
+{
+  "id": "snap_sha256_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "repository_id": "repo_137f1560e9cc410abb9da2d27dfd8383",
+  "root_tree_id": "tree_sha256_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "root_hash": {
+    "algorithm": "sha256",
+    "digest": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "parent_snapshot_ids": [],
+  "entries": [],
+  "metadata": {}
+}

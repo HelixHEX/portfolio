@@ -1,0 +1,10 @@
+{
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "default_ref": "main",
+  "remotes": {
+    "origin": {
+      "name": "origin",
+      "url": "https://registry.astracollab.app/repo_254bd5c3be174866a35c243cc4563647.neb"
+    }
+  }
+}

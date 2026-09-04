@@ -1,0 +1,30 @@
+{
+  "id": "op_d9057131f5b34cf883bf5ada0ab8148b",
+  "repository_id": "repo_137f1560e9cc410abb9da2d27dfd8383",
+  "parent_operation_ids": [],
+  "actor": {
+    "User": "local"
+  },
+  "timestamp_unix_ms": 1786921630588,
+  "kind": "InitRepository",
+  "input_view": {
+    "snapshot_ids": [],
+    "ref_ids": [],
+    "workspace_ids": [],
+    "changeset_ids": [],
+    "proposal_ids": [],
+    "policy_ids": []
+  },
+  "output_view": {
+    "snapshot_ids": [
+      "snap_sha256_e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    ],
+    "ref_ids": [],
+    "workspace_ids": [
+      "work_a8cf501d4c09456fbdf2b88f1cb89efa"
+    ],
+    "changeset_ids": [],
+    "proposal_ids": [],
+    "policy_ids": []
+  }
+}

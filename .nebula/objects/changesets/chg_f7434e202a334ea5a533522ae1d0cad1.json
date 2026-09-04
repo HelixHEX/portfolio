@@ -1,0 +1,17 @@
+{
+  "id": "chg_f7434e202a334ea5a533522ae1d0cad1",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "workspace_id": "work_a8cf501d4c09456fbdf2b88f1cb89efa",
+  "base_snapshot_id": "snap_sha256_195286eae089aad3e892eeaf83ce8dce6fd41980b269eb810fa69d0570399ce7",
+  "next_snapshot_id": "snap_sha256_195286eae089aad3e892eeaf83ce8dce6fd41980b269eb810fa69d0570399ce7",
+  "author": {
+    "User": "local"
+  },
+  "summary": "Local save",
+  "operations": [],
+  "changed_paths": [],
+  "changed_symbols": [],
+  "changed_packages": [],
+  "affected_targets": [],
+  "affected_tests": []
+}

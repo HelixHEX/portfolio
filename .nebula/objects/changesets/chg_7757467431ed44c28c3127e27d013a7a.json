@@ -1,0 +1,27 @@
+{
+  "id": "chg_7757467431ed44c28c3127e27d013a7a",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "workspace_id": "work_a8cf501d4c09456fbdf2b88f1cb89efa",
+  "base_snapshot_id": "snap_sha256_3eb3ca61028d2d2d853765c0eefe33acdab8960c2b72bc5be045b5334b7f5eb0",
+  "next_snapshot_id": "snap_sha256_e1b968fab1b8a6a5d42ccbaa3ce06b1d4a8e02ffbb65a1d4913050a58f76d385",
+  "author": {
+    "User": "local"
+  },
+  "summary": "Local save",
+  "operations": [
+    {
+      "path": "package-lock.json",
+      "kind": "Delete",
+      "before_blob_id": "sha256:ce469e99b6fc80f46061acf0d626143987a4785fb4f7670410607399daad4b97",
+      "after_blob_id": null,
+      "policy_id": null
+    }
+  ],
+  "changed_paths": [
+    "package-lock.json"
+  ],
+  "changed_symbols": [],
+  "changed_packages": [],
+  "affected_targets": [],
+  "affected_tests": []
+}

@@ -1,0 +1,6 @@
+# Loops.so API key for the contact form
+# Create one at https://app.loops.so → Settings → API
+LOOPS_API_KEY=
+
+# Optional: public site URL for absolute metadata
+# NEXT_PUBLIC_SITE_URL=https://eliaswambugu.com

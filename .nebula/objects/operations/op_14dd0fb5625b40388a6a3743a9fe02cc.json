@@ -1,0 +1,34 @@
+{
+  "id": "op_14dd0fb5625b40388a6a3743a9fe02cc",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "parent_operation_ids": [
+    "op_4c5ef196e8764fd59e260eae44171eaf"
+  ],
+  "actor": {
+    "User": "local"
+  },
+  "timestamp_unix_ms": 1786933882772,
+  "kind": "SaveWorkspace",
+  "input_view": {
+    "snapshot_ids": [],
+    "ref_ids": [],
+    "workspace_ids": [],
+    "changeset_ids": [],
+    "proposal_ids": [],
+    "policy_ids": []
+  },
+  "output_view": {
+    "snapshot_ids": [
+      "snap_sha256_72ef1f305129e26709a5e8fd09bbb7d8dd69d4b615ad18102c0d221707a19cc2"
+    ],
+    "ref_ids": [],
+    "workspace_ids": [
+      "work_a8cf501d4c09456fbdf2b88f1cb89efa"
+    ],
+    "changeset_ids": [
+      "chg_0b49fb9ac4a4431584e13c97314f46de"
+    ],
+    "proposal_ids": [],
+    "policy_ids": []
+  }
+}

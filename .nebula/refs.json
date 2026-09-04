@@ -1,0 +1,11 @@
+{
+  "main": {
+    "id": "ref_eliaswambugu_main",
+    "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+    "name": "main",
+    "target": {
+      "Snapshot": "snap_sha256_1b3393d699262e10aa8e34e1779057d498eace4272d5d556d53c5b525417cf43"
+    },
+    "policy_id": null
+  }
+}

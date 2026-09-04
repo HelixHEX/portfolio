@@ -1,0 +1,35 @@
+{
+  "id": "chg_8ad7133009154ae9a25260f6e5bf1d37",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "workspace_id": "work_a8cf501d4c09456fbdf2b88f1cb89efa",
+  "base_snapshot_id": "snap_sha256_72ef1f305129e26709a5e8fd09bbb7d8dd69d4b615ad18102c0d221707a19cc2",
+  "next_snapshot_id": "snap_sha256_822d6e2f46ea9050a41f30594af454044e932ddd5ebbd2685e243e84ec834a6a",
+  "author": {
+    "User": "local"
+  },
+  "summary": "testing",
+  "operations": [
+    {
+      "path": ".env",
+      "kind": "Delete",
+      "before_blob_id": "sha256:81e92e75d3e28e231b2a6e042a7c9a54d7a8d8484c9e5a87d38f7383f1682697",
+      "after_blob_id": null,
+      "policy_id": null
+    },
+    {
+      "path": ".env.example",
+      "kind": "Delete",
+      "before_blob_id": "sha256:4df0d40047391281b11c65ee5773e96738ac7c22c2938c00feb4886db09042bc",
+      "after_blob_id": null,
+      "policy_id": null
+    }
+  ],
+  "changed_paths": [
+    ".env",
+    ".env.example"
+  ],
+  "changed_symbols": [],
+  "changed_packages": [],
+  "affected_targets": [],
+  "affected_tests": []
+}

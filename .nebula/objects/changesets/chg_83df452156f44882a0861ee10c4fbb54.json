@@ -1,0 +1,43 @@
+{
+  "id": "chg_83df452156f44882a0861ee10c4fbb54",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "workspace_id": "work_a8cf501d4c09456fbdf2b88f1cb89efa",
+  "base_snapshot_id": "snap_sha256_822d6e2f46ea9050a41f30594af454044e932ddd5ebbd2685e243e84ec834a6a",
+  "next_snapshot_id": "snap_sha256_c2178bda77c86b5143158a0d5d6098d864d4637a772a0ed9869059e7a2a27cd6",
+  "author": {
+    "User": "local"
+  },
+  "summary": "Local save",
+  "operations": [
+    {
+      "path": ".env",
+      "kind": "Add",
+      "before_blob_id": null,
+      "after_blob_id": "sha256:81e92e75d3e28e231b2a6e042a7c9a54d7a8d8484c9e5a87d38f7383f1682697",
+      "policy_id": null
+    },
+    {
+      "path": ".env.example",
+      "kind": "Add",
+      "before_blob_id": null,
+      "after_blob_id": "sha256:4df0d40047391281b11c65ee5773e96738ac7c22c2938c00feb4886db09042bc",
+      "policy_id": null
+    },
+    {
+      "path": "package-lock.json",
+      "kind": "Modify",
+      "before_blob_id": "sha256:11d0fcdf6e4df2f14e2e306333d002ab6634abb30d4205f9f1ffe60736eec9a0",
+      "after_blob_id": "sha256:4b8b74cf4a14d86876d7d4b1df9c32048ed8844010c147808323e0b95750c026",
+      "policy_id": null
+    }
+  ],
+  "changed_paths": [
+    ".env",
+    ".env.example",
+    "package-lock.json"
+  ],
+  "changed_symbols": [],
+  "changed_packages": [],
+  "affected_targets": [],
+  "affected_tests": []
+}

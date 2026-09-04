@@ -1,0 +1,27 @@
+{
+  "id": "chg_f0f597a740d7492d9042148e8a07d993",
+  "repository_id": "repo_254bd5c3be174866a35c243cc4563647",
+  "workspace_id": "work_a8cf501d4c09456fbdf2b88f1cb89efa",
+  "base_snapshot_id": "snap_sha256_e1b968fab1b8a6a5d42ccbaa3ce06b1d4a8e02ffbb65a1d4913050a58f76d385",
+  "next_snapshot_id": "snap_sha256_1b3393d699262e10aa8e34e1779057d498eace4272d5d556d53c5b525417cf43",
+  "author": {
+    "User": "local"
+  },
+  "summary": "Local save",
+  "operations": [
+    {
+      "path": ".nvmrc",
+      "kind": "Add",
+      "before_blob_id": null,
+      "after_blob_id": "sha256:f14b4987904bcb5814e4459a057ed4d20f58a633152288a761214dcd28780b56",
+      "policy_id": null
+    }
+  ],
+  "changed_paths": [
+    ".nvmrc"
+  ],
+  "changed_symbols": [],
+  "changed_packages": [],
+  "affected_targets": [],
+  "affected_tests": []
+}
