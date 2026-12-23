@@ -55,6 +55,7 @@ export const work: WorkItem[] = [
     cover: "/brand/hero-bloom.png",
     coverAlt: "Warm terracotta light bloom on paper",
     tags: ["Next.js", "AI", "SaaS", "Product"],
+    href: "https://myresumeguru.hrznedge.space/",
     featured: true,
     challenge:
       "Breaking into tech after 250+ rejections meant proving capability through shipped products—not puzzle interviews.",
@@ -74,20 +75,21 @@ export const work: WorkItem[] = [
     year: "2023–",
     role: "Co-Founder",
     summary:
-      "A community brand born from car culture and coffee—rooted in a family coffee-farm story and built with Mikayla Hilario to create shared moments of energy and belonging.",
+      "A coffee brand built around standout Kenyan coffee, with cars, clothing, and gatherings growing from the community around it.",
     cover: "/lens/lens-coffee-swirl.png",
     coverAlt: "Close-up of coffee swirling into cream",
     tags: ["Brand", "Community", "CPG"],
+    href: "https://clutchcoffeeclub.com",
     featured: true,
     challenge:
-      "Translate a personal heritage and shared passion into a brand people can gather around—beyond a single product drop.",
+      "Build a brand with coffee at its center while making room for the car culture and community that bring people together.",
     approach: [
-      "Co-founded with a clear cultural thesis: cars, coffee, and community.",
-      "Connected family coffee-farm roots to a modern Bay Area community brand.",
-      "Treated brand and product as one experience.",
+      "Co-founded Clutch with Mikayla Hilario around coffee, cars, and community.",
+      "Put single-origin Kenyan coffee at the center, led by the 91 Octane roast.",
+      "Built out the brand through coffee, clothing, stories, and car gatherings.",
     ],
     outcome:
-      "A living brand that blends lifestyle, product, and community—parallel to the software work, not separate from it.",
+      "Clutch gives people a place to discover Kenyan coffee and connect through the cars and gatherings around it.",
   },
   {
     slug: "the-next-creatives",
@@ -97,33 +99,35 @@ export const work: WorkItem[] = [
     year: "2025–",
     role: "Co-Founder",
     summary:
-      "A San Francisco creative studio pairing engineering rigor with creative direction—brand systems, digital products, and campaigns for teams who need both taste and execution.",
+      "A software engineering and creative studio building the systems that run businesses and the media that tells their stories.",
     cover: "/brand/duality.png",
     coverAlt: "Engineering grid meeting creative brushwork",
     tags: ["Studio", "Brand", "Creative Direction"],
+    href: "https://tnc-hq.vercel.app/",
     featured: true,
     challenge:
-      "Clients often get either beautiful work that doesn't ship—or products that ship without a point of view.",
+      "Businesses need digital systems that work reliably and creative that communicates clearly, delivered as one connected practice.",
     approach: [
-      "Positioned the studio at the intersection of product and creative.",
-      "Built processes that treat direction and delivery as one loop.",
-      "Applied the model across industries and client scales.",
+      "Co-founded a studio spanning software engineering, design, and media.",
+      "Use a clear delivery process, with project progress and previews visible to clients.",
+      "Bring engineering and creative direction together from planning through launch.",
     ],
     outcome:
-      "A studio identity that frames Elias's dual practice: engineer who directs, creative who ships.",
+      "The Next Creatives presents one studio for both business software and the creative work that supports it.",
   },
   {
     slug: "shinewalk",
     title: "Shinewalk",
     subtitle: "Client product experience",
     category: "client",
-    year: "2025",
+    year: "2026",
     role: "Product & Front-end",
     summary:
       "Client-facing digital experience built for a growing brand—clean UX, clear hierarchy, and a system ready to scale.",
     cover: "/brand/hero-bloom.png",
     coverAlt: "Soft warm gradient texture",
     tags: ["Next.js", "Client", "UX"],
+    href: "https://shinewalk-norcal.vercel.app",
     challenge:
       "Give a client brand a digital home that feels premium without becoming a maintenance burden.",
     approach: [
@@ -135,70 +139,119 @@ export const work: WorkItem[] = [
       "A polished presence that supports growth conversations and day-to-day brand trust.",
   },
   {
-    slug: "buleh",
-    title: "Buleh",
-    subtitle: "Brand & web for a client venture",
+    slug: "wendell-tull",
+    title: "Wendell Tull",
+    subtitle: "Interview prep & career coaching",
     category: "client",
     year: "2025",
-    role: "Engineering & Creative Direction",
+    role: "Engineering & Design",
     summary:
-      "End-to-end web and brand collaboration for a client business—balancing storytelling with a practical product surface.",
-    cover: "/lens/lens-light-study.png",
-    coverAlt: "Architectural light study",
-    tags: ["Client", "Brand", "Web"],
+      "A custom website for Wendell Tull that explains his interview coaching, career preparation, and work with students and professionals.",
+    cover: "/brand/hero-bloom.png",
+    coverAlt: "Soft warm gradient texture",
+    tags: ["Next.js", "Client", "Web"],
+    href: "https://tullone.com/",
     challenge:
-      "Translate an early-stage business narrative into a credible digital footprint.",
+      "Help students and early-career professionals understand Wendell’s coaching services and take the next step toward an appointment.",
     approach: [
-      "Mapped audience journeys before designing screens.",
+      "Built a custom site around interview preparation, coaching sessions, and webinars.",
+      "Made the audiences and services easy to scan, from high school applicants to soon-to-be graduates.",
+      "Added clear paths to learn about Wendell and book a call.",
+    ],
+    outcome:
+      "The site gives prospective clients a clear overview of Wendell’s experience, services, and appointment options.",
+  },
+  /* {
+    slug: "resolvewise",
+    title: "ResolveWise",
+    subtitle: "Client product",
+    category: "client",
+    year: "2025",
+    role: "Engineering & Design",
+    summary:
+      "A client product surface focused on clarity and fast resolution paths.",
+    cover: "/lens/lens-light-study.png",
+    coverAlt: "Soft architectural shadow study",
+    tags: ["Next.js", "Client", "Product"],
+    href: "https://resolvewise.ai",
+    challenge:
+      "Give an early-stage client product a credible, usable digital surface.",
+    approach: [
+      "Mapped user flows before designing screens.",
       "Used typography and whitespace as the primary brand signal.",
       "Kept implementation lean for fast iteration.",
     ],
     outcome:
-      "A cohesive brand + web surface that supports outreach and partnerships.",
-  },
+      "A cohesive product site that supports outreach and partnerships.",
+  }, */
   {
-    slug: "cristian-electrical",
-    title: "Cristian Electrical",
-    subtitle: "Service business website",
+    slug: "wheres-the-fun",
+    title: "Where's the Fun",
+    subtitle: "Local discovery map",
     category: "client",
-    year: "2025",
-    role: "Full-stack Engineer",
-    summary:
-      "A conversion-focused site for a trades business—trust, clarity, and easy contact over decoration.",
-    cover: "/lens/lens-car-curve.png",
-    coverAlt: "Sculptural cream surface with light ribbon",
-    tags: ["Client", "Local Business", "Next.js"],
-    challenge:
-      "Service businesses need trust signals and fast contact—not a design portfolio.",
-    approach: [
-      "Led with services, proof, and a clear CTA.",
-      "Designed for mobile-first discovery.",
-      "Kept content editable and lightweight.",
-    ],
-    outcome:
-      "A practical digital storefront that matches how customers actually hire.",
-  },
-  {
-    slug: "mill-valley-real-estate",
-    title: "Mill Valley Real Estate",
-    subtitle: "Local market presence",
-    category: "client",
-    year: "2024",
+    year: "2026",
     role: "Engineering & Design",
     summary:
-      "A refined web presence for a Bay Area real-estate practice—editorial calm with local credibility.",
-    cover: "/lens/lens-light-study.png",
-    coverAlt: "Soft architectural shadow study",
-    tags: ["Client", "Real Estate", "Brand"],
+      "A local discovery map that helps people find restaurants and businesses through Where’s the Fun.",
+    cover: "/lens/lens-coffee-swirl.png",
+    coverAlt: "Close-up of coffee swirling into cream",
+    tags: ["Next.js", "Client", "Web"],
+    href: "https://map.wheres-the-fun.com",
     challenge:
-      "Stand out in a crowded local market without looking generic or loud.",
+      "Make it easy to explore nearby places and narrow a large directory to businesses that fit what someone is looking for.",
     approach: [
-      "Leaned into place and photography as the brand.",
-      "Structured listings and contact flows simply.",
-      "Matched the quiet luxury of the market.",
+      "Built the experience around a searchable map and local business listings.",
+      "Added category filters so people can focus on places such as restaurants.",
+      "Kept the map and directory together so discovery stays centered on location.",
     ],
     outcome:
-      "A site that feels like the neighborhood—calm, trustworthy, intentional.",
+      "Visitors can browse local businesses, search by place or category, and explore the area on a map.",
+  },
+  {
+    slug: "joinraku",
+    title: "Raku",
+    subtitle: "Calorie-friendly food finder",
+    category: "client",
+    year: "2026",
+    role: "Engineering & Design",
+    summary:
+      "A custom website introducing RAKU, an app for finding calorie-conscious, budget-friendly fast-food options nearby.",
+    cover: "/brand/duality.png",
+    coverAlt: "Engineering grid meeting creative brushwork",
+    tags: ["Next.js", "Client", "Web"],
+    href: "https://joinraku.com",
+    challenge:
+      "Explain how RAKU helps people make more informed fast-food choices when time, budget, or nearby options are limited.",
+    approach: [
+      "Built a landing page around nearby food discovery and the app’s nutrition filters.",
+      "Explained location search, curated menus, value picks, and macro filters in plain language.",
+      "Made the free download options easy to find for both major mobile platforms.",
+    ],
+    outcome:
+      "The site explains what RAKU does, how its food filters work, and where to download the app.",
+  },
+  {
+    slug: "christiana-danielle",
+    title: "Christiana Danielle",
+    subtitle: "Artist, speaker & educator",
+    category: "client",
+    year: "2026",
+    role: "Engineering & Design",
+    summary:
+      "A custom website for recording artist, speaker, and educator Christiana Danielle, bringing her music, signature experiences, and educational programs together.",
+    cover: "/lens/lens-car-curve.png",
+    coverAlt: "Sculptural cream surface with light ribbon",
+    tags: ["Next.js", "Client", "Web"],
+    href: "https://www.christiana-danielle.com/",
+    challenge:
+      "Give Christiana’s distinct work in music, speaking, and education a clear home, with useful paths for audiences and booking inquiries.",
+    approach: [
+      "Built a custom site introducing Christiana and the themes behind her work.",
+      "Organized Night of Healing, Emotive Intelligence, and Bloom Theory as distinct offerings.",
+      "Connected visitors to music, video, program details, and booking information.",
+    ],
+    outcome:
+      "The site gives audiences, schools, and organizations a direct way to explore Christiana’s work and get in touch.",
   },
 ];
 

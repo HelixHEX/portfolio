@@ -82,16 +82,28 @@ export const WorkIndex = ({ items }: WorkIndexProps) => {
             animate={{ opacity: 1, scale: 1 }}
             exit={{ opacity: 0, scale: 0.9 }}
             transition={{ duration: 0.28, ease: [0.16, 1, 0.3, 1] }}
-            className="pointer-events-none absolute left-0 top-0 z-10 hidden w-64 -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-lg shadow-2xl lg:block"
+            className="pointer-events-none absolute left-0 top-0 z-10 hidden h-72 w-96 -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-lg bg-card shadow-2xl lg:block"
             aria-hidden="true"
           >
-            <Image
-              src={active.cover}
-              alt=""
-              width={512}
-              height={384}
-              className="h-48 w-full object-cover"
-            />
+            {active.href ? (
+              <iframe
+                src={active.href}
+                title={`Preview of ${active.title}`}
+                width={1280}
+                height={960}
+                className="h-[960px] w-[1280px] origin-top-left scale-[0.3]"
+                referrerPolicy="no-referrer"
+                sandbox="allow-same-origin allow-scripts allow-popups allow-forms"
+              />
+            ) : (
+              <Image
+                src={active.cover}
+                alt=""
+                width={512}
+                height={384}
+                className="h-full w-full object-cover"
+              />
+            )}
           </motion.div>
         ) : null}
       </AnimatePresence>

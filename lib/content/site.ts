@@ -45,7 +45,7 @@ export const navLinks = [
   { href: "/work", label: "Work" },
   { href: "/studio", label: "Studio" },
   { href: "/services", label: "Services" },
-  { href: "/lens", label: "Lens" },
+  // { href: "/lens", label: "Lens" },
   { href: "/writing", label: "Writing" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
