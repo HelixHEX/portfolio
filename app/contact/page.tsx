@@ -68,13 +68,7 @@ export default function ContactPage() {
               </ul>
             </div>
 
-            <p className="text-xs leading-relaxed text-muted-foreground">
-              Form submissions are delivered via Loops. Add{" "}
-              <code className="rounded bg-muted px-1.5 py-0.5">LOOPS_API_KEY</code>{" "}
-              in <code className="rounded bg-muted px-1.5 py-0.5">.env.local</code>{" "}
-              to enable sending.
-            </p>
-          </FadeIn>
+            </FadeIn>
         </div>
       </section>
     </>

@@ -1,10 +1,8 @@
 import type { Metadata } from "next";
-import Image from "next/image";
 import Link from "next/link";
-import { PageHero } from "@/components/page-hero";
+import { ArrowUpRight } from "lucide-react";
 import { FadeIn } from "@/components/fade-in";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { studio } from "@/lib/content/studio";
 
 export const metadata: Metadata = {
@@ -12,102 +10,93 @@ export const metadata: Metadata = {
   description: studio.pitch,
 };
 
+const members = [
+  { name: "Elias Wambugu", mark: "EW", tone: "clay" },
+  { name: "Christian Thompson", mark: "CT", tone: "olive" },
+  { name: "Fernando Magana", mark: "FM", tone: "blue" },
+] as const;
+
 export default function StudioPage() {
   return (
     <>
-      <PageHero
-        eyebrow={studio.name}
-        title="The studio for taste and delivery"
-        description={studio.pitch}
-      >
-        <div className="flex flex-wrap gap-3">
-          <Button asChild>
-            <Link href="/contact">Start a studio project</Link>
-          </Button>
-          <Button asChild variant="outline">
-            <Link href="/services">View services</Link>
-          </Button>
-        </div>
-      </PageHero>
-
-      <section className="pb-16">
-        <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
+      <section className="px-6 pb-20 pt-24 sm:pb-28 sm:pt-32 md:px-8">
+        <div className="mx-auto max-w-6xl">
           <FadeIn>
-            <div className="relative aspect-[21/9] overflow-hidden rounded-xl border border-border/70">
-              <Image
-                src="/brand/duality.png"
-                alt="Engineering grid meeting creative brushwork"
-                fill
-                className="object-cover"
-                sizes="100vw"
-                priority
-              />
-            </div>
+            <p className="mb-7 text-sm text-muted-foreground">The Next Creatives · California</p>
+            <h1 className="max-w-5xl font-display text-[clamp(3.5rem,10vw,8rem)] leading-[0.91] text-foreground">
+              Three people.
+              <br />
+              One point of view.
+            </h1>
+            <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted-foreground">
+              We bring ideas all the way to life: clear thinking, considered design, and the craft to make it work in the real world.
+            </p>
+            <a
+              href="https://tnc-hq.vercel.app/"
+              target="_blank"
+              rel="noreferrer"
+              className="group mt-7 inline-flex items-center gap-2 border-b border-foreground/30 pb-1 text-sm font-medium text-foreground transition-colors hover:border-terracotta hover:text-terracotta focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-ring"
+            >
+              Visit The Next Creatives
+              <ArrowUpRight className="size-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+            </a>
           </FadeIn>
         </div>
       </section>
 
-      <section className="pb-20">
-        <div className="mx-auto grid w-full max-w-6xl gap-6 px-6 md:grid-cols-3 md:px-8">
-          {studio.ethos.map((item, index) => (
-            <FadeIn key={item.title} delay={index * 0.06}>
-              <Card className="h-full border-border/70 bg-card/60 shadow-none">
-                <CardHeader>
-                  <CardTitle className="font-display text-2xl font-normal">
-                    {item.title}
-                  </CardTitle>
-                </CardHeader>
-                <CardContent>
-                  <p className="text-sm leading-relaxed text-muted-foreground">
-                    {item.body}
-                  </p>
-                </CardContent>
-              </Card>
-            </FadeIn>
-          ))}
-        </div>
-      </section>
-
-      <section className="border-y border-border/60 bg-card/30 py-20">
-        <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
-          <FadeIn className="mb-10">
-            <h2 className="font-display text-4xl text-foreground md:text-5xl">
-              Process
-            </h2>
-          </FadeIn>
-          <div className="grid gap-8 md:grid-cols-4">
-            {studio.process.map((step, index) => (
-              <FadeIn key={step.step} delay={index * 0.05}>
-                <p className="text-xs tracking-[0.2em] text-muted-foreground">
-                  {step.step}
-                </p>
-                <h3 className="mt-3 font-display text-2xl text-foreground">
-                  {step.title}
-                </h3>
-                <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                  {step.body}
-                </p>
+      <section aria-labelledby="members-heading" className="pb-24 sm:pb-32">
+        <div className="mx-auto max-w-6xl px-6 md:px-8">
+          <div className="mb-5 flex items-end justify-between gap-4 border-b border-border/70 pb-4">
+            <h2 id="members-heading" className="font-display text-2xl sm:text-3xl">The people behind the work</h2>
+            <span className="pb-1 text-sm text-muted-foreground">A team of three</span>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {members.map((member, index) => (
+              <FadeIn key={member.name} delay={index * 0.06}>
+                <article className="group">
+                  <div className={`studio-portrait studio-portrait--${member.tone} relative flex aspect-[4/4.5] items-end overflow-hidden p-6 sm:p-8`}>
+                    <span aria-hidden="true" className="studio-monogram font-display">{member.mark}</span>
+                    <span className="relative z-10 text-xs tracking-wide text-foreground/65">The Next Creatives</span>
+                  </div>
+                  <h3 className="mt-5 font-display text-2xl sm:text-3xl">{member.name}</h3>
+                  <p className="mt-1 text-sm text-muted-foreground">Studio member</p>
+                </article>
               </FadeIn>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-20">
-        <div className="mx-auto w-full max-w-6xl px-6 md:px-8">
+      <section aria-labelledby="philosophy-heading" className="border-y border-border/60 bg-card/35 py-20 sm:py-28">
+        <div className="mx-auto grid max-w-6xl gap-12 px-6 md:grid-cols-[0.8fr_1.2fr] md:gap-20 md:px-8">
           <FadeIn>
-            <h2 className="font-display text-4xl text-foreground">Capabilities</h2>
-            <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-              {studio.services.map((service) => (
-                <li
-                  key={service}
-                  className="rounded-lg border border-border/70 bg-background px-5 py-4 text-sm text-foreground"
-                >
-                  {service}
-                </li>
-              ))}
-            </ul>
+            <p className="mb-5 text-sm text-muted-foreground">How we work</p>
+            <h2 id="philosophy-heading" className="max-w-md font-display text-5xl leading-[1.02] sm:text-6xl">
+              Good work should hold up in the world.
+            </h2>
           </FadeIn>
+          <div>
+            {studio.ethos.map((item, index) => (
+              <FadeIn key={item.title} delay={index * 0.07}>
+                <article className="grid gap-3 border-t border-border/70 py-6 sm:grid-cols-[minmax(10rem,0.8fr)_1.2fr] sm:gap-8 sm:py-7">
+                  <h3 className="font-display text-2xl">{item.title}</h3>
+                  <p className="max-w-lg text-sm leading-relaxed text-muted-foreground sm:text-base">{item.body}</p>
+                </article>
+              </FadeIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 sm:py-24">
+        <div className="mx-auto flex max-w-6xl flex-col items-start justify-between gap-7 px-6 sm:flex-row sm:items-end md:px-8">
+          <div>
+            <p className="mb-4 text-sm text-muted-foreground">Have something in mind?</p>
+            <h2 className="font-display text-4xl sm:text-5xl">Let&apos;s make it real.</h2>
+          </div>
+          <Button asChild>
+            <Link href="/contact">Start a conversation</Link>
+          </Button>
         </div>
       </section>
     </>

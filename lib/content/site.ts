@@ -5,7 +5,7 @@ export const site = {
   description:
     "Full-stack engineer and creative director. Founder of Astracollab. Co-founder of The Next Creatives and Clutch Coffee Club. Based in the San Francisco Bay Area.",
   location: "Mill Valley / San Francisco Bay Area",
-  email: "hello@eliaswambugu.com",
+  email: "helixlabsmedia@mgail.com",
   url: "https://eliaswambugu.com",
   socials: {
     instagram: {
@@ -43,8 +43,8 @@ export const site = {
 
 export const navLinks = [
   { href: "/work", label: "Work" },
-  { href: "/studio", label: "Studio" },
   { href: "/services", label: "Services" },
+  { href: "/studio", label: "Studio" },
   // { href: "/lens", label: "Lens" },
   { href: "/writing", label: "Writing" },
   { href: "/about", label: "About" },

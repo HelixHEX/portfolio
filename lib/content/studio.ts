@@ -8,15 +8,15 @@ export const studio = {
   ethos: [
     {
       title: "Ideas that get made",
-      body: "A lot of studios hand you a beautiful presentation and wish you luck. We hand you the finished thing, live and working.",
+      body: "We stay with an idea from the first sketch through launch, shaping it into something clear, useful, and ready to meet the world.",
     },
     {
       title: "The details you feel",
-      body: "How fast it loads, how it moves, how it behaves on your phone — that's not decoration. It's most of the experience.",
+      body: "From the first impression to the smallest moment of use, each detail should feel considered and make the whole experience easier to trust.",
     },
     {
       title: "We speak your industry",
-      body: "An electrician and a startup founder need very different things. We adjust to the room instead of running one playbook.",
+      body: "We learn the people, pressures, and ambitions behind a business before deciding what the work should say and do.",
     },
   ],
   services: [
@@ -195,40 +195,40 @@ export type TimelineItem = {
 
 export const timeline: TimelineItem[] = [
   {
-    year: "2025–",
-    title: "Co-Founder",
-    org: "The Next Creatives",
-    detail: "Creative studio & consulting in San Francisco—brand, product, and campaigns.",
-  },
-  {
-    year: "2024–",
-    title: "Founder",
-    org: "Astracollab",
-    detail: "Building collaboration tools for modern teams across multiple industries.",
-  },
-  {
-    year: "2023–",
-    title: "Co-Founder",
-    org: "Clutch Coffee Club",
-    detail: "Community brand at the intersection of car culture and coffee.",
-  },
-  {
-    year: "2023–2024",
-    title: "User Community Education",
-    org: "Replo",
-    detail: "Helped teams learn and ship with the platform after breaking into full-time tech.",
-  },
-  {
     year: "Earlier",
     title: "Frontend / Software Engineer",
     org: "Sasa · Tech Tree Root",
     detail: "Product engineering across frontend and full-stack roles.",
   },
   {
-    year: "2021–2023",
+    year: "2021–2024",
     title: "Student",
     org: "Dominican University of California",
     detail: "Continued building products, writing, and community while studying.",
+  },
+  {
+    year: "2024–2025",
+    title: "User Community Education",
+    org: "Replo",
+    detail: "Helped teams learn and ship with the platform after breaking into full-time tech.",
+  },
+  {
+    year: "2025–",
+    title: "Co-Founder",
+    org: "The Next Creatives",
+    detail: "Creative studio & consulting in San Francisco—brand, product, and campaigns.",
+  },
+  {
+    year: "2025–",
+    title: "Founder",
+    org: "Astracollab",
+    detail: "Building collaboration tools for modern teams across multiple industries.",
+  },
+  {
+    year: "2025–",
+    title: "Co-Founder",
+    org: "Clutch Coffee Club",
+    detail: "Community brand at the intersection of car culture and coffee.",
   },
 ];
 

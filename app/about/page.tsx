@@ -25,13 +25,13 @@ export default function AboutPage() {
       <section className="pb-16">
         <div className="mx-auto grid w-full max-w-6xl gap-12 px-6 md:grid-cols-2 md:items-start md:px-8">
           <FadeIn>
-            <div className="relative aspect-[4/5] overflow-hidden rounded-xl border border-border/70">
+            <div className="relative aspect-[5/4] overflow-hidden rounded-xl border border-border/70">
               <Image
-                src="/brand/hero-bloom.png"
+                src="/brand/IMG_3996.jpg"
                 alt="Warm studio light texture"
                 fill
                 className="object-cover"
-                sizes="(max-width: 768px) 100vw, 50vw"
+                sizes="(max-width: 900px) 100vw, 50vw"
                 priority
               />
             </div>
@@ -76,9 +76,11 @@ export default function AboutPage() {
               <Button asChild>
                 <Link href="/work">See the work</Link>
               </Button>
+              {/* 
               <Button asChild variant="outline">
                 <Link href="/writing">Read writing</Link>
               </Button>
+              */}
             </div>
           </FadeIn>
         </div>
